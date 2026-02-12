@@ -302,7 +302,7 @@ success = edf_from_extracted_eeg(
 
 | Sensor | Data Shape | Channels | Description | Sample Rate | EDF Support |
 |--------|------------|----------|-------------|-------------|-------------|
-| **EEG** | (samples, 7) | 6 + timestamp | Brain activity signals | ~250 Hz | ✅ Full support |
+| **EEG** | (samples, 7) | 6 + timestamp | Brain activity signals | ~125 Hz | ✅ Full support |
 | **IMU** | (samples, 4) | 3 + timestamp | Motion and orientation data | ~50 Hz | ⚠️ No support |
 | **PPG** | (samples, 4) | 3 + timestamp | Photoplethysmography signals | ~25 Hz | ⚠️ No support |
 | **HR** | (samples, 2) | 1 + timestamp | Heart rate measurements | ~1 Hz | ⚠️ No support |
